@@ -1,0 +1,5 @@
+Warehouse_ID,Warehouse_Name,Region,Capacity_Units
+WH01,Pune Central,West,50000
+WH02,Mumbai West,West,40000
+WH03,Indore Hub,Central,30000
+WH04,Nagpur East,Central,25000

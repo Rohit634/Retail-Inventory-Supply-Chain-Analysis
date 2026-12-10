@@ -1,0 +1,41 @@
+Product_ID,Product_Name,Category,Supplier_ID,Unit_Cost,Selling_Price,Reorder_Level,Max_Stock_Level
+P0001,Wireless Mouse,Electronics,SUP011,6910.0,9576.0,50,138
+P0002,USB Keyboard,Electronics,SUP002,4191.0,5286.0,30,378
+P0003,"LED Monitor 24""",Electronics,SUP001,5884.0,8219.0,52,233
+P0004,Bluetooth Speaker,Electronics,SUP012,2238.0,2946.0,73,119
+P0005,Power Bank 10000mAh,Electronics,SUP005,7492.0,10036.0,29,327
+P0006,HDMI Cable,Electronics,SUP004,3352.0,4831.0,46,367
+P0007,Webcam HD,Electronics,SUP004,7061.0,8532.0,41,240
+P0008,Earbuds,Electronics,SUP003,633.0,757.0,64,304
+P0009,Basmati Rice 5kg,Grocery,SUP012,494.0,711.0,44,197
+P0010,Sunflower Oil 1L,Grocery,SUP002,266.0,343.0,67,156
+P0011,Toor Dal 1kg,Grocery,SUP011,119.0,154.0,39,168
+P0012,Wheat Atta 10kg,Grocery,SUP012,449.0,575.0,29,349
+P0013,Sugar 1kg,Grocery,SUP009,467.0,581.0,66,349
+P0014,Tea Powder 500g,Grocery,SUP002,531.0,672.0,73,186
+P0015,Salt 1kg,Grocery,SUP010,456.0,544.0,69,159
+P0016,Poha 1kg,Grocery,SUP007,44.0,61.0,66,299
+P0017,Pressure Cooker 5L,Home & Kitchen,SUP001,2527.0,3498.0,53,237
+P0018,Non-stick Tawa,Home & Kitchen,SUP001,2077.0,2476.0,34,134
+P0019,Steel Water Bottle,Home & Kitchen,SUP002,2406.0,3107.0,71,269
+P0020,Mixer Grinder,Home & Kitchen,SUP004,2724.0,3651.0,53,266
+P0021,Dinner Set 24pc,Home & Kitchen,SUP004,2045.0,2538.0,56,109
+P0022,Storage Container Set,Home & Kitchen,SUP009,1641.0,1993.0,36,222
+P0023,Shampoo 340ml,Personal Care,SUP010,393.0,480.0,69,117
+P0024,Toothpaste 150g,Personal Care,SUP001,170.0,210.0,46,298
+P0025,Face Wash 100ml,Personal Care,SUP009,277.0,384.0,79,299
+P0026,Body Lotion 400ml,Personal Care,SUP004,218.0,304.0,39,150
+P0027,Hair Oil 200ml,Personal Care,SUP012,69.0,81.0,66,316
+P0028,Bath Soap Pack of 4,Personal Care,SUP011,240.0,288.0,74,250
+P0029,Men's T-Shirt,Apparel,SUP012,635.0,863.0,49,233
+P0030,Women's Kurti,Apparel,SUP009,1138.0,1412.0,61,289
+P0031,Denim Jeans,Apparel,SUP007,1096.0,1289.0,40,135
+P0032,Track Pants,Apparel,SUP004,2416.0,3437.0,49,309
+P0033,Cotton Saree,Apparel,SUP008,885.0,1275.0,35,333
+P0034,Kids Frock,Apparel,SUP010,1877.0,2412.0,64,181
+P0035,A4 Paper Ream,Stationery,SUP005,66.0,94.0,27,236
+P0036,Ball Pen Pack of 10,Stationery,SUP001,105.0,130.0,68,273
+P0037,Notebook 200pg,Stationery,SUP003,95.0,134.0,21,327
+P0038,Stapler,Stationery,SUP012,296.0,379.0,38,288
+P0039,Marker Set,Stationery,SUP007,246.0,331.0,57,125
+P0040,Geometry Box,Stationery,SUP006,184.0,214.0,30,248
